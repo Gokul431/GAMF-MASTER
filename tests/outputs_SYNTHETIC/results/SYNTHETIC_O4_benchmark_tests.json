@@ -1,0 +1,52 @@
+{
+  "script": "O4_benchmark",
+  "data_label": "SYNTHETIC",
+  "seed": 42,
+  "tests": [
+    {
+      "objective": "O4",
+      "hypothesis": "H4a",
+      "test": "Weighted comparison of ai_use (entropy balancing, Hedges g)",
+      "data_label": "SYNTHETIC",
+      "estimate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "p_value": null,
+      "criterion": "",
+      "status": "not tested (blocked)",
+      "n": null,
+      "notes": "harmonisation not confirmed by amendment; outcome mapping missing for ['ai_use', 'ai_trust', 'productivity']; see config/harmonisation_mapping.json open_questions",
+      "extra": {}
+    },
+    {
+      "objective": "O4",
+      "hypothesis": "H4b",
+      "test": "Weighted comparison of ai_trust (entropy balancing, Hedges g)",
+      "data_label": "SYNTHETIC",
+      "estimate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "p_value": null,
+      "criterion": "",
+      "status": "not tested (blocked)",
+      "n": null,
+      "notes": "harmonisation not confirmed by amendment; outcome mapping missing for ['ai_use', 'ai_trust', 'productivity']; see config/harmonisation_mapping.json open_questions",
+      "extra": {}
+    },
+    {
+      "objective": "O4",
+      "hypothesis": "H4c",
+      "test": "Weighted comparison of productivity (entropy balancing, Hedges g)",
+      "data_label": "SYNTHETIC",
+      "estimate": null,
+      "ci_low": null,
+      "ci_high": null,
+      "p_value": null,
+      "criterion": "",
+      "status": "not tested (blocked)",
+      "n": null,
+      "notes": "harmonisation not confirmed by amendment; outcome mapping missing for ['ai_use', 'ai_trust', 'productivity']; see config/harmonisation_mapping.json open_questions",
+      "extra": {}
+    }
+  ]
+}

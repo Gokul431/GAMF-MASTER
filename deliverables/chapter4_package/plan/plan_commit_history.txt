@@ -1,0 +1,5 @@
+380e587  2026-11-24 18:57:59 +0530  Freeze analysis plan before any outcome analysis
+8624e8a  2026-11-24 19:16:37 +0530  Amendment 1: record deviations (R unavailable, invariance estimator, Q2/SRMR variants)
+bcf3990  2026-11-24 20:06:10 +0530  Amendment 2: reframe empirical chapter to developer-level Stack Overflow analysis
+e83d8bd  2026-11-24 20:52:13 +0530  Amendment 3: pre-register GAMF expert-panel validation study (Option C)
+e03fae6  2026-11-29 07:18:48 +0530  Amendment 4: record repository reorganisation (administrative, no analytic change)

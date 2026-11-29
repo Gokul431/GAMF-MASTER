@@ -1,0 +1,47 @@
+{
+  "confirmed": false,
+  "note": "PROPOSAL ONLY. O4 (06_benchmark.py) refuses to run until 'confirmed' is true via a dated amendment in analysis_plan.md.",
+  "open_questions": [
+    "GAMF has no item for individual trust in AI output (SO AIAcc). Which item, if any, measures trust?",
+    "GAMF AI-use items Q51/Q52 are organization-level; SO AISelect is individual. Is Q52 an acceptable proxy?",
+    "Which GAMF item measures perceived productivity for comparison with SO (e.g. Q37)? Which SO column?",
+    "SO has no seniority field: 'Senior Developer' and 'Team Lead' cannot be separated from 'Software Developer / Engineer'."
+  ],
+  "role": {
+    "Developer": {
+      "gamf_Q01": ["Software Developer / Engineer", "Senior Developer", "Team Lead"],
+      "so_DevType": ["Developer, full-stack", "Developer, back-end", "Developer, front-end",
+                     "Developer, desktop or enterprise applications", "Developer, mobile",
+                     "Developer, embedded applications or devices", "Developer, game or graphics",
+                     "Developer, QA or test", "Developer, AI apps or physical AI",
+                     "Architect, software or solutions", "DevOps engineer or professional",
+                     "Cloud infrastructure engineer"]
+    },
+    "Manager": {
+      "gamf_Q01": ["Project Manager", "Engineering Manager"],
+      "so_DevType": ["Engineering manager", "Project manager", "Product manager"]
+    },
+    "Executive": {
+      "gamf_Q01": ["CTO / Technology Director"],
+      "so_DevType": ["Senior executive (C-suite, VP, etc.)", "Founder, technology or otherwise"]
+    },
+    "AI/ML": {
+      "gamf_Q01": ["AI / ML Engineer"],
+      "so_DevType": ["AI/ML engineer", "Data scientist", "Applied scientist"]
+    }
+  },
+  "experience": {
+    "note": "SO WorkExp is whole years and is blank for 0 years, which cannot be told apart from non-response; the 'Less than 1 year' band is therefore dropped from the comparison.",
+    "bands": {
+      "1-3 years": [1, 3],
+      "4-6 years": [4, 6],
+      "7-10 years": [7, 10],
+      "More than 10 years": [11, 100]
+    }
+  },
+  "outcomes": {
+    "ai_use": {"gamf": null, "so": "AISelect"},
+    "ai_trust": {"gamf": null, "so": "AIAcc"},
+    "productivity": {"gamf": null, "so": null}
+  }
+}

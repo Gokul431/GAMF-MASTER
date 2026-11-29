@@ -1,0 +1,21 @@
+check,value,expected,pass,source
+SO2023 raw rows,89184,,,data\raw\so2023\survey_results_public.csv
+SO2023 raw SHA-256,828874a3cf0fa1bbb4c3da6a87e5822b8563bbc04b21f9869479480dbcff410c,,,data\raw\so2023\survey_results_public.csv
+SO2023 professional developers,67237,,,MainBranch filter on raw file
+SO2024 raw rows,65437,,,data\raw\so2024\survey_results_public.csv
+SO2024 raw SHA-256,7f2c2dbf6989d00b80a7351de4bb3af4b52b21cc52d5c947891bbc4f4e5cbe49,,,data\raw\so2024\survey_results_public.csv
+SO2024 professional developers,50207,,,MainBranch filter on raw file
+SO2025 raw rows,49123,,,data\raw\so2025\survey_results_public.csv
+SO2025 raw SHA-256,b10b4b6323962ab22556a342bed96e0662d5897f783fbe5b37cee95843c7abc9,,,data\raw\so2025\survey_results_public.csv
+SO2025 professional developers,37418,,,MainBranch filter on raw file
+SO2025 processed rows = raw professionals,37418,37418,True,SO2025_reframed.parquet
+SO2025 processed ResponseIds found in raw file,37418,37418,True,ResponseId join
+"SO2023 harmonised file rebuilt from raw (n, mean gap)","46859, 0.294351","46859, 0.294351",True,prepare_harmonised(2023) on raw file
+"SO2024 harmonised file rebuilt from raw (n, mean gap)","28087, 0.492586","28087, 0.492586",True,prepare_harmonised(2024) on raw file
+"SO2025 harmonised file rebuilt from raw (n, mean gap)","25690, 0.406540","25690, 0.406540",True,prepare_harmonised(2025) on raw file
+RO1 n (all 13 items),9387,"logged n values: [4693, 4694, 7722]",,SO2025_RO1_scales_tests.json
+RO2 n (5 indicators),23279,"logged n values: [9911, 22357, 23279]",,SO2025_RO2_profiles_tests.json
+RO3 n (PLS indicators),9016,logged n values: [9016],,SO2025_RO3_pls_tests.json
+RO4 n services / product,615 / 14968,"logged n values: [5520, 13341, 13512]",,SO2025_RO4_benchmark_tests.json
+Files in outputs/results/ or outputs/tables/ mentioning SYNTHETIC,0,0,True,
+data labels in outputs/results/test_log.json,"SO2023-25, SO2025",SO only,True,test_log.json

@@ -1,0 +1,1048 @@
+{
+  "total_questions": 54,
+  "dimensions": {
+    "D1": {
+      "label": "Strategy and Leadership",
+      "indicators": [
+        "Q07",
+        "Q08",
+        "Q09",
+        "Q10"
+      ]
+    },
+    "D2": {
+      "label": "Tooling and Integration",
+      "indicators": [
+        "Q11",
+        "Q12",
+        "Q13",
+        "Q14"
+      ]
+    },
+    "D3": {
+      "label": "Data and Knowledge Readiness",
+      "indicators": [
+        "Q15",
+        "Q16",
+        "Q17",
+        "Q18"
+      ]
+    },
+    "D4": {
+      "label": "Skills and Culture",
+      "indicators": [
+        "Q19",
+        "Q20",
+        "Q21",
+        "Q22"
+      ]
+    },
+    "D5": {
+      "label": "GenAI Across the SDLC",
+      "indicators": [
+        "Q23",
+        "Q24",
+        "Q25",
+        "Q26",
+        "Q27"
+      ]
+    },
+    "D6": {
+      "label": "Governance and Responsible AI",
+      "indicators": [
+        "Q28",
+        "Q29",
+        "Q30",
+        "Q31",
+        "Q32"
+      ]
+    },
+    "D7": {
+      "label": "Measurement of Value",
+      "indicators": [
+        "Q33",
+        "Q34",
+        "Q35",
+        "Q36"
+      ]
+    }
+  },
+  "construct_groups": {
+    "demographics": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06"
+    ],
+    "maturity_indicators": [
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "Q23",
+      "Q24",
+      "Q25",
+      "Q26",
+      "Q27",
+      "Q28",
+      "Q29",
+      "Q30",
+      "Q31",
+      "Q32",
+      "Q33",
+      "Q34",
+      "Q35",
+      "Q36"
+    ],
+    "delivery_effectiveness": [
+      "Q37",
+      "Q38",
+      "Q39",
+      "Q40",
+      "Q41",
+      "Q42"
+    ],
+    "organizational_performance": [
+      "Q43",
+      "Q44",
+      "Q45",
+      "Q46",
+      "Q47",
+      "Q48"
+    ],
+    "adoption_info": [
+      "Q49",
+      "Q50",
+      "Q51",
+      "Q52",
+      "Q53",
+      "Q54"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "section": "Respondent and Company Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "What is your current job role?",
+      "response_type": "Single choice",
+      "response_options": [
+        "Software Developer / Engineer",
+        "Senior Developer",
+        "Team Lead",
+        "Project Manager",
+        "Engineering Manager",
+        "CTO / Technology Director",
+        "AI / ML Engineer",
+        "Other"
+      ],
+      "scale_description": ""
+    },
+    {
+      "question_id": "Q02",
+      "section": "Respondent and Company Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "How many years of professional experience do you have?",
+      "response_type": "Single choice",
+      "response_options": [
+        "Less than 1 year",
+        "1\u20133 years",
+        "4\u20136 years",
+        "7\u201310 years",
+        "More than 10 years"
+      ],
+      "scale_description": ""
+    },
+    {
+      "question_id": "Q03",
+      "section": "Respondent and Company Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "How long have you worked at your current organization?",
+      "response_type": "Single choice",
+      "response_options": [
+        "Less than 1 year",
+        "1\u20133 years",
+        "4\u20136 years",
+        "7\u201310 years",
+        "More than 10 years"
+      ],
+      "scale_description": ""
+    },
+    {
+      "question_id": "Q04",
+      "section": "Respondent and Company Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Approximately how many employees work in your organization?",
+      "response_type": "Single choice",
+      "response_options": [
+        "1\u201350",
+        "51\u2013200",
+        "201\u2013500",
+        "501\u20131,000",
+        "1,001\u20135,000",
+        "More than 5,000"
+      ],
+      "scale_description": ""
+    },
+    {
+      "question_id": "Q05",
+      "section": "Respondent and Company Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Which option best describes your organization?",
+      "response_type": "Single choice",
+      "response_options": [
+        "IT services",
+        "Software product development",
+        "IT consulting",
+        "SaaS",
+        "Enterprise software development",
+        "Other"
+      ],
+      "scale_description": ""
+    },
+    {
+      "question_id": "Q06",
+      "section": "Respondent and Company Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "What is your organization's primary software development domain?",
+      "response_type": "Single choice",
+      "response_options": [
+        "Web development",
+        "Mobile development",
+        "Cloud computing",
+        "Enterprise applications",
+        "Data engineering / Analytics",
+        "AI / ML",
+        "Other"
+      ],
+      "scale_description": ""
+    },
+    {
+      "question_id": "Q07",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D1",
+      "dimension_name": "Strategy and Leadership",
+      "question_text": "Our organization has a clearly defined strategy for adopting Generative AI.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q08",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D1",
+      "dimension_name": "Strategy and Leadership",
+      "question_text": "Senior management actively supports Generative AI adoption.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q09",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D1",
+      "dimension_name": "Strategy and Leadership",
+      "question_text": "Our organization has allocated budget and resources for Generative AI initiatives.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q10",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D1",
+      "dimension_name": "Strategy and Leadership",
+      "question_text": "Generative AI adoption goals are aligned with our overall business objectives.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q11",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D2",
+      "dimension_name": "Tooling and Integration",
+      "question_text": "Our organization provides employees with approved Generative AI tools.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q12",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D2",
+      "dimension_name": "Tooling and Integration",
+      "question_text": "Generative AI tools are integrated into our existing software development environments.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q13",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D2",
+      "dimension_name": "Tooling and Integration",
+      "question_text": "Developers can use Generative AI tools within their regular development workflows.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q14",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D2",
+      "dimension_name": "Tooling and Integration",
+      "question_text": "Our organization has established processes for evaluating and selecting Generative AI tools.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q15",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D3",
+      "dimension_name": "Data and Knowledge Readiness",
+      "question_text": "Our organization maintains accessible and well-organized internal technical documentation.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q16",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D3",
+      "dimension_name": "Data and Knowledge Readiness",
+      "question_text": "Relevant organizational knowledge is available to Generative AI systems when required.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q17",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D3",
+      "dimension_name": "Data and Knowledge Readiness",
+      "question_text": "Our organization has processes to ensure the accuracy and quality of data used by Generative AI systems.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q18",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D3",
+      "dimension_name": "Data and Knowledge Readiness",
+      "question_text": "Appropriate access controls protect confidential organizational information used with Generative AI.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q19",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D4",
+      "dimension_name": "Skills and Culture",
+      "question_text": "Employees receive training on effective Generative AI usage.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q20",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D4",
+      "dimension_name": "Skills and Culture",
+      "question_text": "Developers understand the limitations and potential inaccuracies of Generative AI outputs.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q21",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D4",
+      "dimension_name": "Skills and Culture",
+      "question_text": "Our organization encourages employees to experiment with Generative AI tools.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q22",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D4",
+      "dimension_name": "Skills and Culture",
+      "question_text": "Employees are encouraged to share knowledge and best practices related to Generative AI.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q23",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D5",
+      "dimension_name": "GenAI Across the SDLC",
+      "question_text": "Generative AI is used during requirements analysis and documentation.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q24",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D5",
+      "dimension_name": "GenAI Across the SDLC",
+      "question_text": "Generative AI is used during software architecture and design.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q25",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D5",
+      "dimension_name": "GenAI Across the SDLC",
+      "question_text": "Generative AI is used during code generation and implementation.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q26",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D5",
+      "dimension_name": "GenAI Across the SDLC",
+      "question_text": "Generative AI is used for software testing and debugging.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q27",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D5",
+      "dimension_name": "GenAI Across the SDLC",
+      "question_text": "Generative AI is used for code review, maintenance, or deployment activities.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q28",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D6",
+      "dimension_name": "Governance and Responsible AI",
+      "question_text": "Our organization has documented policies governing Generative AI usage.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q29",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D6",
+      "dimension_name": "Governance and Responsible AI",
+      "question_text": "Our organization has guidelines for protecting sensitive information when using Generative AI.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q30",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D6",
+      "dimension_name": "Governance and Responsible AI",
+      "question_text": "AI-generated code and content are reviewed by qualified personnel before acceptance.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q31",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D6",
+      "dimension_name": "Governance and Responsible AI",
+      "question_text": "Our organization evaluates Generative AI outputs for security, accuracy, and reliability.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q32",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D6",
+      "dimension_name": "Governance and Responsible AI",
+      "question_text": "Responsibility for monitoring and managing Generative AI risks is clearly assigned.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q33",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D7",
+      "dimension_name": "Measurement of Value",
+      "question_text": "Our organization measures productivity improvements resulting from Generative AI.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q34",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D7",
+      "dimension_name": "Measurement of Value",
+      "question_text": "Our organization tracks the impact of Generative AI on software quality.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q35",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D7",
+      "dimension_name": "Measurement of Value",
+      "question_text": "Our organization evaluates the financial benefits and costs of Generative AI adoption.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q36",
+      "section": "Generative AI Maturity Assessment",
+      "dimension_code": "D7",
+      "dimension_name": "Measurement of Value",
+      "question_text": "Our organization regularly reviews Generative AI performance and adjusts its adoption strategy.",
+      "response_type": "5-point maturity scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "Not sure / Not applicable"
+      ],
+      "scale_description": "1 = Not implemented; 2 = Initial / Experimental; 3 = Partially implemented; 4 = Widely implemented; 5 = Fully integrated and continuously optimized"
+    },
+    {
+      "question_id": "Q37",
+      "section": "Software Project Delivery Effectiveness",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has reduced the time required to complete software development tasks.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q38",
+      "section": "Software Project Delivery Effectiveness",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has improved our team's ability to meet project deadlines.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q39",
+      "section": "Software Project Delivery Effectiveness",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has increased the overall development throughput of our teams.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q40",
+      "section": "Software Project Delivery Effectiveness",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has reduced the time required to identify and resolve software defects.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q41",
+      "section": "Software Project Delivery Effectiveness",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has improved the consistency and quality of software deliverables.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q42",
+      "section": "Software Project Delivery Effectiveness",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has improved collaboration and coordination among project team members.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q43",
+      "section": "Organizational Performance",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has improved our organization's overall operational efficiency.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q44",
+      "section": "Organizational Performance",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has reduced software development and maintenance costs.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q45",
+      "section": "Organizational Performance",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has improved customer satisfaction.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q46",
+      "section": "Organizational Performance",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has increased our organization's ability to deliver projects competitively.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q47",
+      "section": "Organizational Performance",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has improved our organization's ability to innovate and develop new solutions.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q48",
+      "section": "Organizational Performance",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Generative AI adoption has contributed positively to our organization's overall business performance.",
+      "response_type": "5-point agreement scale",
+      "response_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "scale_description": "1 = Strongly disagree; 2 = Disagree; 3 = Neutral; 4 = Agree; 5 = Strongly agree"
+    },
+    {
+      "question_id": "Q49",
+      "section": "Generative AI Adoption Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "How long has your organization been using Generative AI tools?",
+      "response_type": "Single choice",
+      "response_options": [
+        "Not yet adopted",
+        "Less than 6 months",
+        "6\u201312 months",
+        "1\u20132 years",
+        "More than 2 years"
+      ],
+      "scale_description": ""
+    },
+    {
+      "question_id": "Q50",
+      "section": "Generative AI Adoption Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Which Generative AI tools does your organization use? Select all that apply.",
+      "response_type": "Multiple choice",
+      "response_options": [
+        "ChatGPT",
+        "GitHub Copilot",
+        "Google Gemini",
+        "Claude",
+        "Amazon Q Developer",
+        "Cursor",
+        "Windsurf",
+        "Other",
+        "Not currently using Generative AI"
+      ],
+      "scale_description": ""
+    },
+    {
+      "question_id": "Q51",
+      "section": "Generative AI Adoption Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Approximately what percentage of developers in your organization regularly use Generative AI?",
+      "response_type": "Single choice",
+      "response_options": [
+        "0%",
+        "1\u201320%",
+        "21\u201340%",
+        "41\u201360%",
+        "61\u201380%",
+        "81\u2013100%",
+        "Not sure"
+      ],
+      "scale_description": ""
+    },
+    {
+      "question_id": "Q52",
+      "section": "Generative AI Adoption Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "How frequently are Generative AI tools used for software development in your organization?",
+      "response_type": "Single choice",
+      "response_options": [
+        "Never",
+        "Rarely",
+        "Sometimes",
+        "Often",
+        "Very often"
+      ],
+      "scale_description": ""
+    },
+    {
+      "question_id": "Q53",
+      "section": "Generative AI Adoption Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "What is the biggest barrier to Generative AI adoption in your organization?",
+      "response_type": "Single choice",
+      "response_options": [
+        "Data privacy / security concerns",
+        "Lack of employee skills or training",
+        "Cost",
+        "Lack of management support",
+        "Unclear business value",
+        "Integration difficulties",
+        "Legal / regulatory concerns",
+        "Resistance to change",
+        "Other"
+      ],
+      "scale_description": ""
+    },
+    {
+      "question_id": "Q54",
+      "section": "Generative AI Adoption Information",
+      "dimension_code": null,
+      "dimension_name": null,
+      "question_text": "Does your organization have a dedicated AI governance or AI adoption team?",
+      "response_type": "Single choice",
+      "response_options": [
+        "Yes",
+        "No",
+        "Planned",
+        "Not sure"
+      ],
+      "scale_description": ""
+    }
+  ]
+}

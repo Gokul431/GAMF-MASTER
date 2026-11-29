@@ -1,0 +1,159 @@
+================================================================================
+GENAI ADOPTION AND MATURITY FRAMEWORK (GAMF) - VERIFIED PIPELINE RESULTS
+================================================================================
+Generated from: d:\Python\GAMF\reports\metrics\*
+Random Seed: 42
+Note: Phases 2-5, 7, and 8 run on the reproducible synthetic survey dataset
+      (150 fictional firms, 600 responses). Phase 6 runs on the simulated
+      staggered-adoption repository panel (simulated_did_panel).
+
+--------------------------------------------------------------------------------
+1. PHASE 3: HYBRID GENAI MATURITY INDEX WEIGHTS (Algorithm 1)
+--------------------------------------------------------------------------------
+Source: reports/metrics/phase03_weights_summary.json
+
+Fuzzy AHP Consistency Check:
+  lambda_max    = 7.000000
+  CI            = 0.000000
+  CR            = 0.000000  (< 0.10 threshold, Consistent = True)
+
+Dimension Weights Comparison:
+  Dim  Label                          Fuzzy AHP   Entropy EWM   Hybrid Mult   Hybrid Convex (a=0.5)
+  ---  -----------------------------  ---------   -----------   -----------   ---------------------
+  D1   Strategy and Leadership         0.169807      0.130900      0.158239                0.150354
+  D2   Tooling and Integration         0.150869      0.114734      0.123228                0.132801
+  D3   Data and Knowledge Readiness    0.128583      0.156047      0.142842                0.142315
+  D4   Skills and Culture              0.120222      0.129248      0.110618                0.124735
+  D5   GenAI Across the SDLC           0.181496      0.121293      0.156719                0.151394
+  D6   Governance and Responsible AI   0.141197      0.174247      0.175149                0.157722
+  D7   Measurement of Value            0.107826      0.173532      0.133205                0.140679
+
+Active Method: multiplicative
+
+--------------------------------------------------------------------------------
+2. PHASE 4: CLUSTERING & LEARNED MATURITY LEVELS (Algorithm 2)
+--------------------------------------------------------------------------------
+Source: reports/metrics/phase04_clustering_comparison.csv & phase04_gmm_bic_sweep.csv
+
+K = 5 Model Comparison:
+  Model            BIC        AIC        Log-Lik    Entropy R2   Silhouette   Davies-Bouldin   Calinski-Harabasz
+  ---------------  ---------  ---------  ---------  ----------   ----------   --------------   -----------------
+  GMM (tied)       1617.5978  1415.8853  -640.9426      0.8870       0.1982           1.3281            166.3259
+  K-Means                N/A        N/A        N/A         N/A       0.2899           1.1128            220.0010
+  LPA (spherical)  1596.4906  1464.0227  -688.0113      0.9465       0.2929           1.1028            219.3169
+
+GMM BIC Sweep Summary (Best Covariance = tied for K=2..7):
+  K=2 (tied): BIC = 1559.7379, Silhouette = 0.4761
+  K=3 (tied): BIC = 1581.0242, Silhouette = 0.4099
+  K=4 (tied): BIC = 1586.6800, Silhouette = 0.2531
+  K=5 (tied): BIC = 1617.5978, Silhouette = 0.1982
+  K=6 (tied): BIC = 1627.0148, Silhouette = 0.0983
+  K=7 (tied): BIC = 1676.7911, Silhouette = 0.1996
+
+--------------------------------------------------------------------------------
+3. PHASE 5: MPI-NET PREDICTIVE ENSEMBLE & SHAP (Algorithm 3)
+--------------------------------------------------------------------------------
+Source: reports/metrics/phase05_mpi_net_cv_metrics.csv & phase05_shap_importance.csv
+
+5-Fold Firm-Grouped Out-of-Fold (OOF) Cross-Validation:
+  Target: delivery_effectiveness
+    XGB (OOF)     : RMSE = 0.3464, MAE = 0.2664, R2 = 0.8541
+    LGBM (OOF)    : RMSE = 0.3426, MAE = 0.2680, R2 = 0.8573
+    RF (OOF)      : RMSE = 0.3387, MAE = 0.2602, R2 = 0.8606
+    MPI-Net (OOF) : RMSE = 0.3398, MAE = 0.2636, R2 = 0.8596
+
+  Target: organizational_performance
+    XGB (OOF)     : RMSE = 0.3496, MAE = 0.2744, R2 = 0.8480
+    LGBM (OOF)    : RMSE = 0.3464, MAE = 0.2725, R2 = 0.8508
+    RF (OOF)      : RMSE = 0.3410, MAE = 0.2679, R2 = 0.8554
+    MPI-Net (OOF) : RMSE = 0.3409, MAE = 0.2669, R2 = 0.8555
+
+Global Mean |SHAP| Importance by Dimension:
+  Dim  Label                          Mean |SHAP| (Perf)   Mean |SHAP| (Deliv)
+  ---  -----------------------------  ------------------   -------------------
+  D3   Data and Knowledge Readiness             0.334079              0.343479
+  D1   Strategy and Leadership                  0.200434              0.072487
+  D7   Measurement of Value                     0.113255              0.028294
+  D6   Governance and Responsible AI            0.112689              0.092979
+  D5   GenAI Across the SDLC                    0.071874              0.205717
+  D2   Tooling and Integration                  0.066435              0.097299
+  D4   Skills and Culture                       0.051384              0.095222
+
+--------------------------------------------------------------------------------
+4. PHASE 6: STAGGERED DIFFERENCE-IN-DIFFERENCES (Algorithm 4)
+--------------------------------------------------------------------------------
+Source: reports/metrics/phase06_did_summary.csv
+
+Callaway & Sant'Anna (2021) Overall ATT & Pre-Trends Joint Wald Test:
+  Outcome           Overall ATT     SE      95% CI               ATT p    Pre-Trends Wald (p)   Parallel Trends
+  ----------------  -----------  ------   -------------------  -------  -------------------   ---------------
+  cycle_time_hours      -5.8458  0.3857   [-6.6017, -5.0899]    0.0000  12.0670 (p=0.2806)    Supported
+  throughput_prs        +6.6157  0.4578   [+5.7184, +7.5129]    0.0000   7.9592 (p=0.6328)    Supported
+  defect_rate           -0.0213  0.0019   [-0.0251, -0.0175]    0.0000   6.5474 (p=0.7674)    Supported
+
+--------------------------------------------------------------------------------
+5. PHASE 7: PSYCHOMETRICS, PLS-SEM (5,000 BOOTSTRAPS) & fsQCA
+--------------------------------------------------------------------------------
+Source: reports/metrics/phase07_reliability.csv, phase07_structural_paths.csv, phase07_fsqca_solutions.csv
+
+Construct Reliability & Convergent Validity:
+  Construct   Items   Cronbach Alpha   Composite Rel (CR)    AVE     Min Loading   Mean Loading
+  ---------   -----   --------------   ------------------   ------   -----------   ------------
+  D1              4           0.9331               0.9523   0.8330        0.8997         0.9126
+  D2              4           0.9288               0.9494   0.8243        0.9029         0.9079
+  D3              4           0.9290               0.9496   0.8248        0.9051         0.9082
+  D4              4           0.9332               0.9523   0.8332        0.9064         0.9128
+  D5              5           0.9475               0.9597   0.8265        0.8982         0.9091
+  D6              5           0.9490               0.9609   0.8308        0.9058         0.9115
+  D7              4           0.9357               0.9540   0.8384        0.9129         0.9156
+  DELIV           6           0.9509               0.9607   0.8031        0.8872         0.8961
+  PERF            6           0.9437               0.9553   0.7807        0.8715         0.8835
+
+PLS-SEM Structural Paths (5,000 Bootstrap Samples):
+  Path                                     Beta     Boot SE    t-stat    p-value    95% CI              Sig (95%)
+  -------------------------------------  -------  -------   --------  ---------  ------------------  ---------
+  Maturity -> Delivery (a)                0.9436   0.0687     13.738   0.000000  [ 0.8125,  1.0837]  True
+  Governance D6 -> Delivery              -0.0155   0.0729     -0.213   0.831417  [-0.1598,  0.1289]  False
+  Moderation (Maturity x D6) -> Deliv     0.0338   0.0379      0.891   0.373063  [-0.0316,  0.1183]  False
+  Maturity -> Performance (c' direct)     0.6839   0.0628     10.894   0.000000  [ 0.5594,  0.8061]  True
+  Delivery -> Performance (b)             0.2701   0.0646      4.182   0.000029  [ 0.1433,  0.3965]  True
+  Indirect Mediation (a x b)              0.2549   0.0665      3.833   0.000126  [ 0.1317,  0.3938]  True
+
+fsQCA Configurational Solutions:
+  Complex Solutions:
+    ~D2 * D3 * D4 * D5 * D6 * D7   : Consistency = 0.9743, Raw Cov = 0.3182, Unique Cov = 0.0058
+    D1 * D3 * D4 * D5 * D6 * D7    : Consistency = 0.9939, Raw Cov = 0.7286, Unique Cov = 0.0018
+    D1 * D2 * D4 * D5 * D6 * D7    : Consistency = 0.9932, Raw Cov = 0.7339, Unique Cov = 0.0182
+    D1 * D2 * D3 * D5 * D6 * D7    : Consistency = 0.9950, Raw Cov = 0.7371, Unique Cov = 0.0102
+    D1 * D2 * D3 * ~D4 * D6 * D7   : Consistency = 0.9840, Raw Cov = 0.3357, Unique Cov = 0.0113
+    D1 * D2 * D3 * D4 * D5 * D6    : Consistency = 0.9964, Raw Cov = 0.7337, Unique Cov = 0.0180
+  Parsimonious Solutions:
+    D7 : Consistency = 0.9120, Raw Cov = 0.9000, Unique Cov = 0.0021
+    D6 : Consistency = 0.9011, Raw Cov = 0.9057, Unique Cov = 0.0005
+    D5 : Consistency = 0.8943, Raw Cov = 0.9036, Unique Cov = 0.0004
+    D4 : Consistency = 0.8984, Raw Cov = 0.8989, Unique Cov = 0.0027
+    D3 : Consistency = 0.9163, Raw Cov = 0.8960, Unique Cov = 0.0011
+    D2 : Consistency = 0.8893, Raw Cov = 0.9150, Unique Cov = 0.0016
+    D1 : Consistency = 0.9075, Raw Cov = 0.9092, Unique Cov = 0.0049
+
+--------------------------------------------------------------------------------
+6. PHASE 8: COUNTERFACTUAL RECOMMENDATIONS (Algorithm 5 - Top 3 per Sample Firm)
+--------------------------------------------------------------------------------
+Source: reports/metrics/phase08_sample_recommendations.csv
+
+FIRM_005 (Baseline Level 1: Exploring):
+  1. Improve D3 (+1.50)          | Effort: 1.5 | dDeliv: +0.0062 | dPerf: +0.4495 | ROI: 0.2997 | -> Level 1
+  2. Improve D7 (+1.00)          | Effort: 1.0 | dDeliv: +0.0421 | dPerf: +0.4205 | ROI: 0.4205 | -> Level 2: Experimenting
+  3. Improve D4 (+0.75)&D5(+0.75)| Effort: 1.5 | dDeliv: +0.3830 | dPerf: +0.3732 | ROI: 0.2488 | -> Level 1
+
+FIRM_011 (Baseline Level 2: Experimenting):
+  1. Improve D1 (+0.75)&D3(+0.75)| Effort: 1.5 | dDeliv: +0.3168 | dPerf: +0.5107 | ROI: 0.3404 | -> Level 2
+  2. Improve D1 (+0.75)&D2(+0.75)| Effort: 1.5 | dDeliv: +0.2687 | dPerf: +0.4282 | ROI: 0.2855 | -> Level 3: Standardizing
+  3. Improve D3 (+1.50)          | Effort: 1.5 | dDeliv: +0.3187 | dPerf: +0.4161 | ROI: 0.2774 | -> Level 2
+
+FIRM_002 (Baseline Level 3: Standardizing):
+  1. Improve D1 (+0.75)&D6(+0.75)| Effort: 1.5 | dDeliv: +0.3575 | dPerf: +0.7300 | ROI: 0.4867 | -> Level 3
+  2. Improve D2 (+0.75)&D6(+0.75)| Effort: 1.5 | dDeliv: +0.4245 | dPerf: +0.6493 | ROI: 0.4329 | -> Level 4: Scaling
+  3. Improve D6 (+0.75)&D7(+0.75)| Effort: 1.5 | dDeliv: +0.3986 | dPerf: +0.6290 | ROI: 0.4194 | -> Level 4: Scaling
+================================================================================
+

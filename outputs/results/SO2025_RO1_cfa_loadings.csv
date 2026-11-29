@@ -1,0 +1,14 @@
+data_label,item,std_loading,statement
+SO2025,IMP1,0.6702559258339916,AI agents have accelerated my learning about new technologies or codebases.
+SO2025,IMP2,0.6595183076033752,AI agents have helped me automate repetitive tasks.
+SO2025,IMP3,0.7568447397010798,AI agents have helped me solve complex problems more effectively.
+SO2025,IMP4,0.5944352616222148,AI agents have improved collaboration within my team.
+SO2025,IMP5,0.7291884542109862,AI agents have improved the quality of my code.
+SO2025,IMP6,0.8276539914737862,AI agents have increased my productivity.
+SO2025,IMP7,0.7667083047955832,AI agents have reduced the time spent on specific development tasks.
+SO2025,BAR1,0.39010119420796363,I am concerned about the accuracy of the information provided by AI agents.
+SO2025,BAR2,0.4460066745131247,I have concerns about the security and privacy of data when using AI agents.
+SO2025,BAR3,0.5951481502682479,Integrating AI agents with my existing tools and workflows can be difficult.
+SO2025,BAR4,0.5924828045715889,It takes significant time and effort to learn how to use AI agents effectively.
+SO2025,BAR5,0.3227845388471106,My company's IT and/or InfoSec teams have strict rules that do not allow me to use AI agent tools or platforms
+SO2025,BAR6,0.5057979909409233,The cost of using certain AI agent platforms is a barrier.

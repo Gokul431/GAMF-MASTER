@@ -1,0 +1,35 @@
+[
+  {
+    "outcome": "cycle_time_hours",
+    "overall_att": -5.8458,
+    "se": 0.3857,
+    "ci_95_low": -6.6017,
+    "ci_95_high": -5.0899,
+    "att_p_value": 0.0,
+    "pretrends_wald_stat": 12.067,
+    "pretrends_p_value": 0.2806,
+    "parallel_trends_supported": true
+  },
+  {
+    "outcome": "throughput_prs",
+    "overall_att": 6.6157,
+    "se": 0.4578,
+    "ci_95_low": 5.7184,
+    "ci_95_high": 7.5129,
+    "att_p_value": 0.0,
+    "pretrends_wald_stat": 7.9592,
+    "pretrends_p_value": 0.6328,
+    "parallel_trends_supported": true
+  },
+  {
+    "outcome": "defect_rate",
+    "overall_att": -0.0213,
+    "se": 0.0019,
+    "ci_95_low": -0.0251,
+    "ci_95_high": -0.0175,
+    "att_p_value": 0.0,
+    "pretrends_wald_stat": 6.5474,
+    "pretrends_p_value": 0.7674,
+    "parallel_trends_supported": true
+  }
+]

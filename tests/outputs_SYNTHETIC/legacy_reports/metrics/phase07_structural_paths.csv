@@ -1,0 +1,7 @@
+path,beta,boot_se,t_stat,p_value,ci_2_5,ci_97_5,significant_95
+Maturity -> Delivery (a),0.9436,0.0687,13.738,0.0,0.8125,1.0837,True
+Governance D6 -> Delivery,-0.0155,0.0729,-0.213,0.831417,-0.1598,0.1289,False
+Moderation (Maturity x D6) -> Delivery,0.0338,0.0379,0.891,0.373063,-0.0316,0.1183,False
+Maturity -> Performance (c' direct),0.6839,0.0628,10.894,0.0,0.5594,0.8061,True
+Delivery -> Performance (b),0.2701,0.0646,4.182,2.9e-05,0.1433,0.3965,True
+Indirect Mediation (a x b),0.2549,0.0665,3.833,0.000126,0.1317,0.3938,True

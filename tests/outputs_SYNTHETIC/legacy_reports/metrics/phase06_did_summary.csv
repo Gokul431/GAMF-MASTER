@@ -1,0 +1,4 @@
+outcome,overall_att,se,ci_95_low,ci_95_high,att_p_value,pretrends_wald_stat,pretrends_p_value,parallel_trends_supported
+cycle_time_hours,-5.8458,0.3857,-6.6017,-5.0899,0.0,12.067,0.2806,True
+throughput_prs,6.6157,0.4578,5.7184,7.5129,0.0,7.9592,0.6328,True
+defect_rate,-0.0213,0.0019,-0.0251,-0.0175,0.0,6.5474,0.7674,True

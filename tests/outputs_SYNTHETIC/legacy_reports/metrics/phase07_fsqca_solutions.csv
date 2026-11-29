@@ -1,0 +1,14 @@
+solution_type,recipe,consistency,raw_coverage,unique_coverage
+Complex,~D2 * D3 * D4 * D5 * D6 * D7,0.9743,0.3182,0.0058
+Complex,D1 * D3 * D4 * D5 * D6 * D7,0.9939,0.7286,0.0018
+Complex,D1 * D2 * D4 * D5 * D6 * D7,0.9932,0.7339,0.0182
+Complex,D1 * D2 * D3 * D5 * D6 * D7,0.995,0.7371,0.0102
+Complex,D1 * D2 * D3 * ~D4 * D6 * D7,0.984,0.3357,0.0113
+Complex,D1 * D2 * D3 * D4 * D5 * D6,0.9964,0.7337,0.018
+Parsimonious,D7,0.912,0.9,0.0021
+Parsimonious,D6,0.9011,0.9057,0.0005
+Parsimonious,D5,0.8943,0.9036,0.0004
+Parsimonious,D4,0.8984,0.8989,0.0027
+Parsimonious,D3,0.9163,0.896,0.0011
+Parsimonious,D2,0.8893,0.915,0.0016
+Parsimonious,D1,0.9075,0.9092,0.0049

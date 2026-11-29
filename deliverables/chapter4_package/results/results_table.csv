@@ -1,0 +1,24 @@
+objective,hypothesis,description,status,notes,estimate,ci_low,ci_high,p_value,criterion,data
+RO1,(objective),Validate developer-level AI Impact and AI Barrier scales,met,"6/6 hypotheses tested; 1 supported, 2 partially, 3 not supported",,,,,,
+RO2,(objective),Identify developer GenAI-adoption profiles,met,"1/1 hypotheses tested; 0 supported, 0 partially, 1 not supported",,,,,,
+RO3,(objective),"Adoption -> perceived impact -> job satisfaction (PLS-SEM), InfoSec moderation",met,"4/4 hypotheses tested; 4 supported, 0 partially, 0 not supported",,,,,,
+RO4,(objective),Compare IT-services and product developers (entropy-balanced),met,"3/3 hypotheses tested; 0 supported, 0 partially, 3 not supported",,,,,,
+RO5,(objective),Drivers of the AI trust-use gap and their stability 2023-2025,met,"4/4 hypotheses tested; 2 supported, 1 partially, 1 not supported",,,,,,
+RO1,H1a,Two-factor structure (EFA),partially supported,"parallel analysis retained 3; 11/13 items meet loading rule; failing: BAR1, BAR5",11.0,,,,"PA retains 2 AND all 13 items load >= .40, no cross-loading >= .30",SO2025
+RO1,H1b,CFA fit,not supported,"chi2=2009.7, df=64, TLI=0.875, RMSEA=0.080, SRMR=0.052",0.8974694257091645,,,,"CFI>=.90, TLI>=.90, RMSEA<=.08, SRMR<=.08",SO2025
+RO1,H1c,"Reliability (alpha, CR)",not supported,alpha=0.628,0.6396332739476139,,,,alpha>=.70 and CR>.70,SO2025
+RO1,H1d,Convergent validity (AVE),not supported,min std loading=0.323,0.2360599260120141,,,,> .50,SO2025
+RO1,H1e,Discriminant validity (HTMT),supported,,0.23553872004225482,,,,< .85,SO2025
+RO1,H1f,Scalar invariance across org size,partially supported,"Small (n=3142), Medium (n=2083), Large (n=2497)",-0.014641160858171465,,,,metric and scalar steps hold,SO2025
+RO2,H2,Five adoption profiles,not supported,"GMM (full) K=4 (lowest BIC among admissible); entropy=0.931, ARI=0.782, smallest=14.2%; criteria disagree: True",4.0,,,,frozen rule selects K = 5,SO2025
+RO3,H3a,ADOPT -> IMPACT > 0,supported,Holm p=0; f2=0.6018806440283719,0.6203088001908665,0.607086953757524,0.6335940145158221,0.0,"positive, 95% CI excludes 0",SO2025
+RO3,H3b,IMPACT -> JOBSAT > 0,supported,Holm p=0; f2=0.0025794705768332933,0.06409480963069455,0.037609387277086605,0.09214898217401808,0.0,"positive, 95% CI excludes 0",SO2025
+RO3,H3c,Indirect ADOPT -> IMPACT -> JOBSAT > 0,supported,Holm p=0; f2=n/a,0.03975857446047814,0.02339983833107143,0.05725996463711581,0.0,"positive, 95% CI excludes 0",SO2025
+RO3,H3d,InfoSec restrictions weaken ADOPT -> IMPACT,supported,Holm p=0.0104; f2=0.0007073471835716054,-0.02114650872512544,-0.037065755248626056,-0.0047699424392981206,0.0104,"negative, 95% CI excludes 0",SO2025
+RO4,H4a,Services report higher AI use,not supported,"Holm p=0.942; services mean=2.685, balanced product mean=2.750; effective n product=5449; descriptive, not causal",-0.04303520813033115,-0.1324994152428754,0.043830992359691866,0.314,95% CI excludes 0 (g > 0),SO2025
+RO4,H4b,Services differ in AI trust,not supported,"Holm p=0.942; services mean=1.605, balanced product mean=1.631; effective n product=5382; descriptive, not causal",-0.022099165921810066,-0.10809145809655595,0.06962954632696464,0.599,95% CI excludes 0 (two-sided),SO2025
+RO4,H4c,Services report higher productivity impact,not supported,"Holm p=0.942; services mean=3.732, balanced product mean=3.798; effective n product=2332; descriptive, not causal",-0.061293188015673475,-0.21015000091200345,0.0778376408879572,0.419,95% CI excludes 0 (g > 0),SO2025
+RO5,H5a,Context predicts the trust-use gap,supported,"Holm-adjusted p=0; country-cluster bootstrap (1000); fixed hyperparameters, no tuning",0.10509549536760632,0.07866237876098861,0.1215834877397184,0.0,R2 > 0 with 95% CI excluding 0,SO2025
+RO5,H5b,LightGBM beats linear baseline,not supported,"Holm-adjusted p=0; country-cluster bootstrap (1000); fixed hyperparameters, no tuning",-0.021887274627151343,-0.02784177443910939,-0.01304745789013096,0.0,difference > 0 with 95% CI excluding 0,SO2025
+RO5,H5c,Same drivers for services and product developers,supported,"n services=526, product=12804; Industry excluded (constant within groups); 100 bootstrap resamples",0.3,0.2579166666666667,0.9,,rho > 0 with 95% CI excluding 0,SO2025
+RO5,H5d,Drivers stable 2023-2025,partially supported,,0.5666666666666667,,,,both comparisons meet rule,SO2023-25

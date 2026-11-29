@@ -1,0 +1,56 @@
+{
+  "primary_questionnaire_spec": {
+    "path": "dataset\\GAMF_Company_Survey_Questionnaire.csv",
+    "exists": true,
+    "is_directory": false,
+    "size_mb": 0.016
+  },
+  "kaggle_ai_company_adoption": {
+    "path": "dataset\\kaggle\\ai_company_adoption.csv",
+    "exists": true,
+    "is_directory": false,
+    "size_mb": 38.55
+  },
+  "stackoverflow_results": {
+    "path": "dataset\\stackoverflow\\results.csv",
+    "exists": true,
+    "is_directory": false,
+    "size_mb": 134.366
+  },
+  "stackoverflow_schema": {
+    "path": "dataset\\stackoverflow\\schema.csv",
+    "exists": true,
+    "is_directory": false,
+    "size_mb": 0.029
+  },
+  "gharchive_template": {
+    "path": "dataset\\stackoverflow\\gharchive.py",
+    "exists": true,
+    "is_directory": false,
+    "size_mb": 0.0
+  },
+  "aidev_dir": {
+    "path": "dataset\\aidev",
+    "exists": false,
+    "is_directory": false,
+    "size_mb": 0.0
+  },
+  "devgpt_dir": {
+    "path": "dataset\\devgpt",
+    "exists": false,
+    "is_directory": false,
+    "size_mb": 0.0
+  },
+  "jira_dir": {
+    "path": "dataset\\jira",
+    "exists": false,
+    "is_directory": false,
+    "size_mb": 0.0
+  },
+  "inventory_report": {
+    "path": "DATASET_INVENTORY_2.md",
+    "exists": true,
+    "is_directory": false,
+    "size_mb": 0.038
+  }
+}
